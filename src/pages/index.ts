@@ -1,0 +1,12 @@
+export { default as LoginPage } from './LoginPage';
+export { default as RegisterPage } from './RegisterPage';
+export { default as AdminDashboardPage } from './AdminDashboardPage';
+export { default as EmployeeDashboardPage } from './EmployeeDashboardPage';
+export { default as EmployeeListPage } from './EmployeeListPage';
+export { default as EmployeeDetailPage } from './EmployeeDetailPage';
+export { default as AddEmployeePage } from './AddEmployeePage';
+export { default as EditEmployeePage } from './EditEmployeePage';
+export { default as ProfilePage } from './ProfilePage';
+export { default as SettingsPage } from './SettingsPage';
+export { default as DepartmentsPage } from './DepartmentsPage';
+export { default as NotFoundPage } from './NotFoundPage';
